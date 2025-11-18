@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athena Sweet</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Onde simbologia encontra alegria</h1>
+    </header>
+
+    <section>
+        <h2>Conheça nossa ordo</h2>
+        <div class="produtos">
+            <div class="card">
+                <img src="{{ url_for('static', filename='bolo.jpg') }}" alt="Bolo">
+                <p>Bolos</p>
+            </div>
+            <div class="card">
+                <img src="{{ url_for('static', filename='doces.jpg') }}" alt="Doces">
+                <p>Doces</p>
+            </div>
+            <div class="card">
+                <img src="{{ url_for('static', filename='torta.jpg') }}" alt="Torta">
+                <p>Tortas</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
